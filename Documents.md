@@ -1,4 +1,4 @@
-## **Vítejte v dokumentaci k meteo stanice pomocí mikročipu ESP8266.**
+### **Vítejte v dokumentaci k meteo stanice pomocí mikročipu ESP8266.**
 
 Moje meteo stanice s přístupem na internet s pomocí esp8266 s použitím frameworku Homie a PLATFORMIEM.
 
@@ -7,10 +7,10 @@ Moje meteo stanice s přístupem na internet s pomocí esp8266 s použitím fram
 
 
 
-### Konfigurátor:
+**Konfigurátor:**
 http://marvinroger.github.io/homie-esp8266/
 
-### Zdroje:
+**Zdroje:**
 https://github.com/marvinroger/homie-esp8266
 https://platformio.org/
 https://learn.adafruit.com/wifi-weather-station-with-tft-display/overview
