@@ -1,4 +1,4 @@
-**## Vítejte v dokumentaci k meteo stanice pomocí mikročipu ESP8266.**
+**Vítejte v dokumentaci k meteo stanice pomocí mikročipu ESP8266.**
 Moje meteo stanice s přístupem na internet s pomocí esp8266 s použitím frameworku Homie a PLATFORMIEM.
 
 14.9 - 30.9: Seznamování s problematikou Homie a PLATFORMIA
