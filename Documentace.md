@@ -3,10 +3,6 @@
 Moje meteo stanice s přístupem na internet s pomocí mikročipu ESP8266 s použitím frameworku Homie a PLATFORMIO.
 Pro svůj projekt jsem si vybral visual studio code
 
-14.9 - 30.9: Seznamování s problematikou Homie a PLATFORMIA
-1.10 - 8.10: Práce s ESP8266
-
-
 
 **Konfigurátor:**
 http://marvinroger.github.io/homie-esp8266/
