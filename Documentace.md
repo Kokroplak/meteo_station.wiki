@@ -11,3 +11,17 @@ http://marvinroger.github.io/homie-esp8266/
 https://github.com/marvinroger/homie-esp8266
 https://platformio.org/
 https://learn.adafruit.com/wifi-weather-station-with-tft-display/overview
+
+pio run -t upload -> upload na esp
+
+pio run -t uploadfs -> upload na mqtt
+
+pio device monitor -> monitoruje ve VS code terminálu
+
+mosquitto_pub -t homie/18fe34d8a419/switch/on/set -m "false" -> vypne ledku (true zapne)
+
+mosquitto_sub -t "#" -v -> vypíše mqtt
+
+sudo apt install mosquitto
+
+sudo apt install mosquitto clients -> sub a pub
