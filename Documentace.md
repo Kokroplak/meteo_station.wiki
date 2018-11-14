@@ -1,7 +1,7 @@
 ### **Vítejte v dokumentaci k meteo stanice pomocí mikročipu ESP8266.**
 
-Moje meteo stanice s přístupem na internet s pomocí mikročipu ESP8266 s použitím frameworku Homie a PLATFORMIO.
-Pro svůj projekt jsem si vybral visual studio code
+Moje meteo stanice s přístupem na internet s pomocí mikročipu ESP8266 s použitím Homie a frameworku PLATFORMIO.
+Pro svůj projekt jsem si vybral visual studio code pro napsání kódu. Pro MQTT jsem si vybral mosquitto.
 
 
 **Konfigurátor:**
@@ -14,7 +14,7 @@ https://learn.adafruit.com/wifi-weather-station-with-tft-display/overview
 
 pio run -t upload -> upload na esp
 
-pio run -t uploadfs -> upload na mqtt
+pio run -t uploadfs -> upload konfigurační stránku
 
 pio device monitor -> monitoruje ve VS code terminálu
 
