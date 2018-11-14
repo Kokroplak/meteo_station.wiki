@@ -25,3 +25,7 @@ mosquitto_sub -t "#" -v -> vypíše mqtt
 sudo apt install mosquitto
 
 sudo apt install mosquitto clients -> sub a pub
+
+mosquitto_sub -h test.mosquitto.org -t esp/temperature -v (-v ukazuje cestu)
+
+mosquitto_pub -h test.mosquitto.org -t esp/temperature -m něco
